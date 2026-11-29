@@ -96,6 +96,4 @@ Thwordle is opened for Hacktoberfest contribution! -> https://github.com/narze/t
   [![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=narze&layout=compact&langs_count=10&hide_border=true&custom_title=Languages&bg_color=00000000&hide=PHP)](https://github.com/narze)
   
   [![Wakatime Stats](https://github-readme-stats.vercel.app/api/wakatime/?username=narze&layout=compact&langs_count=16&hide_border=true&custom_title=Wakatime&bg_color=00000000)](https://wakatime.com/@narze)
-  
-  <img src="https://count.getloli.com/get/@:narze?theme=3d-num">
 </div>
